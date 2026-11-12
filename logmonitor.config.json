@@ -1,0 +1,20 @@
+{
+  "roots": ["C:\\"],
+  "exclude_paths": [
+    "C:\\ProgramData",
+    "C:\\inetpub",
+    "C:\\Intel",
+    "C:\\OneDriveTemp",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)"
+  ],
+  "exclude_dir_names": ["$Recycle.Bin", "System Volume Information", "$WinREAgent", "Config.Msi"],
+  "extensions": [".log", ".txt"],
+  "skip_cloud_only_files": true,
+  "follow_junctions": false,
+  "max_read_mb": 300,
+  "search_max_file_mb": 300,
+  "search_max_results": 3000,
+  "search_timeout_sec": 120,
+  "port": 8765
+}
